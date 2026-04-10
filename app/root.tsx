@@ -13,8 +13,8 @@ import "./app.css";
 
 export function meta({ }: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "React Router Car Recipes" },
+    { name: "description", content: "Welcome to React Router Car Recipes!" },
   ];
 }
 
