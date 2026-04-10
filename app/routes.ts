@@ -4,5 +4,8 @@ export default [
   index("routes/home.tsx"),
   route("/discover", "routes/discover.tsx"),
   route("/app", "routes/app.tsx"),
-  route("settings", "routes/settings.tsx"),
+  route("settings", "routes/settings.tsx", [
+    route("app", "routes/settings/app.tsx"),
+    route("discover", "routes/settings/discover.tsx"),
+  ]),
 ] satisfies RouteConfig;
